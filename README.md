@@ -506,4 +506,4 @@ A few behaviors worth knowing:
 
 ## License
 
-MIT
+[MIT](license.md)
